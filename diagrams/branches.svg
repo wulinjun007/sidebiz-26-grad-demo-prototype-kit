@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="三分支图：正常、超时、人工退回" font-family="PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect width="900" height="380" fill="#fbfaf6"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#23211d"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c62f1f"/></marker></defs>
+<rect x="35" y="165" width="150" height="58" fill="#e6dfd0"/><rect x="30" y="160" width="150" height="58" fill="#fff" stroke="#23211d"/>
+<text x="105.0" y="185" font-size="15" font-weight="700" text-anchor="middle" fill="#23211d">锁车并检测</text><text x="105.0" y="205" font-size="12" text-anchor="middle" fill="#5d574d">01 熄火停车</text>
+<rect x="245" y="165" width="160" height="58" fill="#e6dfd0"/><rect x="240" y="160" width="160" height="58" fill="#fff" stroke="#23211d"/>
+<text x="320.0" y="185" font-size="15" font-weight="700" text-anchor="middle" fill="#23211d">正在检测后排</text><text x="320.0" y="205" font-size="12" text-anchor="middle" fill="#5d574d">02 · 加载态 ≤ 6 秒</text>
+<rect x="485" y="45" width="170" height="58" fill="#e6dfd0"/><rect x="480" y="40" width="170" height="58" fill="#fff" stroke="#23211d"/>
+<text x="565.0" y="65" font-size="15" font-weight="700" text-anchor="middle" fill="#23211d">正常：无人 / 有活动</text><text x="565.0" y="85" font-size="12" text-anchor="middle" fill="#5d574d">02 无人 或 03 遗留提醒</text>
+<rect x="485" y="165" width="170" height="58" fill="#e6dfd0"/><rect x="480" y="160" width="170" height="58" fill="#fff" stroke="#c62f1f"/>
+<text x="565.0" y="185" font-size="15" font-weight="700" text-anchor="middle" fill="#c62f1f">超时：6 秒无响应</text><text x="565.0" y="205" font-size="12" text-anchor="middle" fill="#5d574d">02 · 超时态</text>
+<rect x="485" y="285" width="170" height="58" fill="#e6dfd0"/><rect x="480" y="280" width="170" height="58" fill="#fff" stroke="#23211d"/>
+<text x="565.0" y="305" font-size="15" font-weight="700" text-anchor="middle" fill="#23211d">人工复核</text><text x="565.0" y="325" font-size="12" text-anchor="middle" fill="#5d574d">04 · 退回分支</text>
+<rect x="725" y="165" width="150" height="58" fill="#e6dfd0"/><rect x="720" y="160" width="150" height="58" fill="#fff" stroke="#23211d"/>
+<text x="795.0" y="185" font-size="15" font-weight="700" text-anchor="middle" fill="#23211d">已处理并记录</text><text x="795.0" y="205" font-size="12" text-anchor="middle" fill="#5d574d">06 · 终态</text>
+<polyline points="180,189 236,189" fill="none" stroke="#23211d" stroke-width="1.4" marker-end="url(#a)"/>
+<polyline points="320,160 320,69 476,69" fill="none" stroke="#23211d" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="330" y="60" font-size="12" fill="#23211d" font-family="Menlo,Consolas,monospace">DONE / 检测到活动</text>
+<polyline points="400,189 476,189" fill="none" stroke="#c62f1f" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="404" y="180" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">after 6000ms</text>
+<polyline points="650,69 795,69 795,156" fill="none" stroke="#23211d" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="660" y="60" font-size="12" fill="#23211d" font-family="Menlo,Consolas,monospace">确认锁车 / 处理</text>
+<polyline points="650,189 716,189" fill="none" stroke="#c62f1f" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="656" y="180" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">人工确认</text>
+<polyline points="565,218 565,276" fill="none" stroke="#23211d" stroke-width="1.4" marker-end="url(#a)" stroke-dasharray="5 4"/>
+<text x="572" y="252" font-size="12" fill="#23211d" font-family="Menlo,Consolas,monospace">误报→复核</text>
+<polyline points="650,309 795,309 795,222" fill="none" stroke="#23211d" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="680" y="300" font-size="12" fill="#23211d" font-family="Menlo,Consolas,monospace">确认误报</text>
+<polyline points="480,300 440,300 440,98 476,98" fill="none" stroke="#c62f1f" stroke-width="1.4" marker-end="url(#ar)" stroke-dasharray="5 4"/>
+<text x="300" y="330" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">确有乘员：退回提醒</text>
+<text x="30" y="30" font-size="13" fill="#c62f1f" font-family="Menlo,Consolas,monospace">三分支：正常 / 超时 / 人工退回（与原型台样例一一对应）</text>
+</svg>

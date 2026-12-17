@@ -1,0 +1,25 @@
+// t3：用 PptxGenJS 生成 10 页答辩稿（虚构课题），再由 python-pptx 和 LibreOffice 打开核验
+import pptxgen from "pptxgenjs";
+import fs from "node:fs";
+import { execSync } from "node:child_process";
+const pages = ["封面：虚构课题《夜归同行》","研究背景与问题","用户与场景","竞品与机会","设计目标与指标","信息架构","关键流程（含异常）","原型演示","可用性测试结果（样例数据）","总结与致谢"];
+const p = new pptxgen(); p.layout = "LAYOUT_WIDE";
+pages.forEach((t, i) => { const s = p.addSlide(); s.background = { color: "F4F1EA" };
+  s.addText(String(i+1).padStart(2,"0"), { x: 0.5, y: 0.4, w: 1.2, h: 0.5, fontSize: 14, color: "C8321E", fontFace: "Arial" });
+  s.addText(t, { x: 0.5, y: 1.0, w: 12, h: 1, fontSize: 30, bold: true, color: "222222", fontFace: "Microsoft YaHei" });
+  s.addShape(p.ShapeType.line, { x: 0.5, y: 2.1, w: 6, h: 0, line: { color: "C8321E", width: 1 } }); });
+fs.mkdirSync("out", { recursive: true });
+await p.writeFile({ fileName: "out/t3_defense.pptx" });
+const checks = [];
+const ok = (n, c, d="") => checks.push({ name: n, pass: !!c, detail: d });
+const size = fs.statSync("out/t3_defense.pptx").size; ok("pptx 文件生成", size > 10000, size + " bytes");
+const py = execSync("python3 -c \"import pptx;pr=pptx.Presentation('out/t3_defense.pptx');print(len(pr.slides));print(pr.slides[0].shapes[1].text_frame.text)\"").toString().trim().split("\n");
+ok("python-pptx 打开，页数 = 10", py[0] === "10", py[0]); ok("首页标题可读回", py[1].includes("夜归同行"), py[1]);
+execSync("cd out && timeout 120 soffice --headless --convert-to pdf t3_defense.pptx >/dev/null 2>&1");
+const pdfp = execSync("pdfinfo out/t3_defense.pdf | grep Pages").toString().trim();
+ok("LibreOffice 转 PDF 成功且 10 页", /\b10\b/.test(pdfp), pdfp);
+execSync("pdftoppm -png -r 40 -f 1 -l 1 out/t3_defense.pdf out/t3_p1");
+ok("首页可渲染成图", fs.readdirSync("out").some(f => f.startsWith("t3_p1")));
+const pass = checks.filter(c => c.pass).length;
+fs.writeFileSync("t3_result.json", JSON.stringify({ tool: "pptxgenjs", version: JSON.parse(fs.readFileSync("node_modules/pptxgenjs/package.json")).version, pass, total: checks.length, checks }, null, 2));
+console.log("t3:", pass + "/" + checks.length);

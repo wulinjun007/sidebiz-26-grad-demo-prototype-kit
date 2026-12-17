@@ -1,0 +1,53 @@
+{
+  "tool": "xstate",
+  "version": "5.33.5",
+  "pass": 9,
+  "total": 9,
+  "checks": [
+    {
+      "name": "初始在首页",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "热区跳到 scan.loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "正常分支 → normal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "确认后进入人工审核",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "人工退回 → 回到 scan.loading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "超时分支：80ms 无响应 → timeout",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "通过后到达 final",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final 后忽略事件（不会误跳）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "非法事件在首页被忽略",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

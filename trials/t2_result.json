@@ -1,0 +1,38 @@
+{
+  "tool": "driver.js",
+  "version": "1.14.0",
+  "pass": 6,
+  "total": 6,
+  "checks": [
+    {
+      "name": "弹层出现，标题为第 1 步",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "第 1 步高亮 #a",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "下一步 → 第 2 步",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "进度文字",
+      "pass": true,
+      "detail": "2 of 3"
+    },
+    {
+      "name": "方向键 → 第 3 步",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Esc 关闭讲解",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

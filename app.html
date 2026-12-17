@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>演示原型台 + 答辩页序生成器｜方向 26</title>
+<meta name="description" content="可运行的交互演示原型模板：热区、状态切换、讲解模式，可导出单文件 HTML；答辩页序生成器可导出 PPTX / Markdown。">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="lib/player.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="top">
+  <span class="brand">DIR-26 · 演示原型台</span>
+  <nav aria-label="页面导航"><a href="index.html">← 方案与研究</a><a href="#proto">原型模板</a><a href="#deck">答辩页序</a><a href="index.html#verify">验证</a></nav>
+</header>
+<main id="main">
+<section class="board" id="proto" aria-labelledby="h-proto">
+ <div class="foam">
+  <p class="dim"><span><i></i> A · 可运行原型 · 1600 × 900 <i></i></span></p>
+  <h1 id="h-proto" style="font-size:clamp(24px,4vw,38px)">演示原型台</h1>
+  <p class="lead">样例是虚构课题《车内遗留提醒》的 6 个中控屏页面。点按钮会跳页；上方切状态；打开「显示热区」能看到每个热区连到哪里；「讲解模式」用 ← → 翻步，Esc 退出。换成你自己的课题时，改右边的 JSON 就行。</p>
+  <div class="tool">
+   <div>
+    <div id="player"></div>
+    <p class="status" id="where" aria-live="polite"></p>
+    <div class="chips" id="states" role="group" aria-label="切换当前页面状态"></div>
+    <div class="ctl" role="group" aria-label="原型操作">
+     <button type="button" id="hot" aria-pressed="false">显示热区</button>
+     <button type="button" id="nstart">开始讲解</button>
+     <button type="button" id="nprev" disabled>上一步</button>
+     <button type="button" id="nnext" disabled>下一步</button>
+     <button type="button" id="nstop" disabled>结束讲解</button>
+     <button type="button" id="back">后退</button>
+     <button type="button" id="reset">回到起点</button>
+    </div>
+   </div>
+   <div class="side">
+    <h3>导出</h3>
+    <div class="ctl">
+     <button type="button" class="btn primary" id="ex-html">导出单文件原型 HTML</button>
+     <button type="button" class="btn" id="ex-json">导出原型 JSON</button>
+    </div>
+    <p class="status">单文件 HTML 不联网、不需要安装，带热区和讲解模式。已在 Chromium 里用 file:// 打开测过；Safari、Edge 没有实测，答辩前请在现场电脑上先开一次。</p>
+    <details>
+     <summary>编辑原型数据（JSON）</summary>
+     <label for="json" style="display:block;font-size:13px;margin:6px 0">页面、热区（x / y / w / h 为百分比）、状态、讲解步骤</label>
+     <textarea id="json" spellcheck="false"></textarea>
+     <div class="ctl"><button type="button" class="btn primary" id="apply">应用修改</button><button type="button" class="btn" id="restore">恢复样例</button></div>
+     <p class="err" id="jerr" role="alert"></p>
+     <details><summary>字段说明</summary><ul style="font-size:13px;line-height:1.6;padding-left:1.2em;margin:6px 0">
+      <li><code>start</code>：起始页的 id</li>
+      <li><code>screens.页面id.blocks</code>：页面里的元素；<code>type</code> 可选 title / text / card / warn / btn / meter；<code>x y w h</code> 是占屏幕的百分比</li>
+      <li>热区：给元素加 <code>to</code>（跳到哪页）和 / 或 <code>state</code>（切到哪个状态），它就变成可点的按钮</li>
+      <li><code>states.状态名</code>：<code>hide</code> 隐藏哪些元素，<code>blocks</code> 额外显示哪些元素，<code>after: {ms, to, state}</code> 到时间自动跳转</li>
+      <li><code>stateNames</code>：自定义状态的中文名，例如 <code>{"venting": "已开窗"}</code></li>
+      <li><code>narration</code>：讲解步骤，每步写 <code>screen state target title say seconds</code></li>
+     </ul></details>
+    </details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="board" id="deck" aria-labelledby="h-deck">
+ <div class="foam">
+  <p class="dim"><span><i></i> B · 答辩页序 · 按秒分配 <i></i></span></p>
+  <h2 id="h-deck"><span class="no">B</span>答辩页序生成器</h2>
+  <p class="lead">选答辩类型和时长，生成每页讲什么、讲多久、你自己要准备什么。导出的 PPTX 只是占位结构，内容需要你本人完成。</p>
+  <form class="form" id="dform" onsubmit="return false">
+   <label>类型<select id="d-kind"><option value="thesis">毕业设计答辩</option><option value="contest">设计大赛路演</option></select></label>
+   <label>时长（分钟）<select id="d-min"><option>5</option><option>8</option><option selected>10</option><option>15</option><option>20</option></select></label>
+   <label>课题 / 作品名<input type="text" id="d-topic" maxlength="40" placeholder="例如：车内遗留提醒（虚构）"></label>
+   <label class="chk"><input type="checkbox" id="d-demo" checked> 含原型现场演示</label>
+   <label class="chk"><input type="checkbox" id="d-data"> 有可用性测试 / 调研数据</label>
+   <label class="chk"><input type="checkbox" id="d-team"> 团队参赛</label>
+  </form>
+  <div class="timeline" id="tl" aria-hidden="true"></div>
+  <div class="tl-dim" aria-hidden="true"><span>0:00</span><span id="tl-end"></span></div>
+  <div class="tw" tabindex="0" role="region" aria-label="页序表，可横向滚动"><table id="dtable"><caption class="status" style="caption-side:top;text-align:left" id="dcap"></caption><thead><tr><th>#</th><th>起始</th><th>时长</th><th>页面</th><th>讲什么</th><th>你需要准备</th></tr></thead><tbody></tbody></table></div>
+  <p class="status" id="dropped"></p>
+  <div class="ctl">
+   <button type="button" class="btn primary" id="ex-pptx">导出 PPTX 页序骨架</button>
+   <button type="button" class="btn" id="ex-md">导出 Markdown</button>
+   <button type="button" class="btn" id="ex-djson">导出 JSON</button>
+  </div>
+  <p class="status" id="dstat" aria-live="polite"></p>
+ </div>
+</section>
+</main>
+<footer class="foot">方向 26 · 模板与服务说明，不代做毕设或作业，不承诺成绩或获奖。样例课题和数据均为虚构。代码 MIT。</footer>
+<script src="lib/proto-core.js"></script>
+<script src="lib/player.js"></script>
+<script src="data/sample-proto.js"></script>
+<script src="assets/player-src.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

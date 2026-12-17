@@ -1,0 +1,9 @@
+trials/node_modules/
+trials/out/
+trials/*.log
+trials/t5.done
+trials/dbg.mjs
+__pycache__/
+media/*.jpg
+assets/*.jpg
+screenshots/

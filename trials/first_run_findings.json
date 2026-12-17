@@ -1,0 +1,27 @@
+[
+  {
+    "found": "首次跑 t5：工具页 0 个元素渲染、首页图片空白。原因：写文件时 </script> 被转义成 <\\/script>，浏览器把后面的脚本标签都当成第一个脚本的内容",
+    "fix": "app.html 和 _build.py 里改回 </script>；app.js 字符串内的 <\\/script> 保留（防止单文件导出提前闭合）",
+    "check": "t5 43/46"
+  },
+  {
+    "found": "390px 下首页宽 599px：.grid2 的网格列被 560px 最小宽度的表格撑开",
+    "fix": ".grid2>*,.hero>*,.tool>*{min-width:0}",
+    "check": "首页 390px"
+  },
+  {
+    "found": "axe：大赛专用的「团队参赛」在毕设模式下用 opacity .5 变灰，对比度 3.13",
+    "fix": "毕设模式下直接隐藏这个选项",
+    "check": "工具页 axe 0"
+  },
+  {
+    "found": "axe：下载用的临时 <a> 没有文字（link-name×2）；缺 favicon 产生 404",
+    "fix": "临时链接加文字并 hidden；加 data: 图标",
+    "check": "脚本错误 0"
+  },
+  {
+    "found": "axe：可横向滚动的表格容器不能用键盘聚焦（scrollable-region-focusable）",
+    "fix": "表格容器加 tabindex=0、role=region 和 aria-label",
+    "check": "t5 46/46"
+  }
+]

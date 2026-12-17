@@ -1,0 +1,33 @@
+{
+  "tool": "pptxgenjs",
+  "version": "4.0.1",
+  "pass": 5,
+  "total": 5,
+  "checks": [
+    {
+      "name": "pptx 文件生成",
+      "pass": true,
+      "detail": "103852 bytes"
+    },
+    {
+      "name": "python-pptx 打开，页数 = 10",
+      "pass": true,
+      "detail": "10"
+    },
+    {
+      "name": "首页标题可读回",
+      "pass": true,
+      "detail": "封面：虚构课题《夜归同行》"
+    },
+    {
+      "name": "LibreOffice 转 PDF 成功且 10 页",
+      "pass": true,
+      "detail": "Pages:           10"
+    },
+    {
+      "name": "首页可渲染成图",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

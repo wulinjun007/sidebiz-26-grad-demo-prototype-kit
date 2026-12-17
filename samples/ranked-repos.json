@@ -1,0 +1,362 @@
+[
+ {
+  "rank": 1,
+  "full": "statelyai/xstate",
+  "label": "实测通过",
+  "s": [
+   34,
+   24,
+   19,
+   10
+  ],
+  "total": 87,
+  "use": "原型页面和状态的转移表",
+  "mech": "显式状态 + 事件表 + after 定时转移：加载 6 秒没结果自动进超时分支",
+  "license": "MIT",
+  "stars": 30660,
+  "latest_commit": "3d47cfc2016098a8034de5ab6cd3f0152a8a50a1",
+  "latest_commit_shanghai": "2026-12-16 09:12"
+ },
+ {
+  "rank": 2,
+  "full": "nilbuild/driver.js",
+  "label": "实测通过",
+  "s": [
+   35,
+   25,
+   12,
+   10
+  ],
+  "total": 82,
+  "use": "讲解模式",
+  "mech": "步骤 = 目标元素 + 讲解卡 + 上一步/下一步/方向键/Esc",
+  "license": "MIT",
+  "stars": 27385,
+  "latest_commit": "7c442ae7e2722585de297ffe97b6e3e99e951b45",
+  "latest_commit_shanghai": "2026-11-14 23:25"
+ },
+ {
+  "rank": 3,
+  "full": "gitbrent/PptxGenJS",
+  "label": "实测通过",
+  "s": [
+   34,
+   26,
+   10,
+   8
+  ],
+  "total": 78,
+  "use": "答辩页序导出 PPTX",
+  "mech": "浏览器里直接 writeFile 生成 .pptx，不经过服务器",
+  "license": "MIT",
+  "stars": 6479,
+  "latest_commit": "3c9ec1b687c174952166f6a34b5e87ebf69fa469",
+  "latest_commit_shanghai": "2025-06-26 08:00"
+ },
+ {
+  "rank": 4,
+  "full": "hakimel/reveal.js",
+  "label": "源码或文档可见",
+  "s": [
+   30,
+   25,
+   13,
+   10
+  ],
+  "total": 78,
+  "use": "网页版答辩稿的备选",
+  "mech": "URL hash 记住当前页，刷新后回到同一页；演讲者视图",
+  "license": "MIT",
+  "stars": 72780,
+  "latest_commit": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
+  "latest_commit_shanghai": "2026-10-01 03:38"
+ },
+ {
+  "rank": 5,
+  "full": "slidevjs/slidev",
+  "label": "源码或文档可见",
+  "s": [
+   28,
+   22,
+   13,
+   10
+  ],
+  "total": 73,
+  "use": "Markdown 写答辩稿",
+  "mech": "Markdown 一页一节，可导出 PDF / PPTX",
+  "license": "MIT",
+  "stars": 49865,
+  "latest_commit": "5bbb54da59e6729da04a6e79632f45840879ee9b",
+  "latest_commit_shanghai": "2026-12-17 09:52"
+ },
+ {
+  "rank": 6,
+  "full": "penpot/penpot",
+  "label": "源码或文档可见",
+  "s": [
+   30,
+   18,
+   14,
+   8
+  ],
+  "total": 70,
+  "use": "开源设计与原型工具",
+  "mech": "画板之间的交互连线、原型播放",
+  "license": "MPL-2.0",
+  "stars": 63551,
+  "latest_commit": "9646ebd53599da3295c711ae672ba779e172d21e",
+  "latest_commit_shanghai": "2026-12-17 06:22"
+ },
+ {
+  "rank": 7,
+  "full": "excalidraw/excalidraw",
+  "label": "源码或文档可见",
+  "s": [
+   20,
+   24,
+   14,
+   10
+  ],
+  "total": 68,
+  "use": "答辩里的手绘流程图",
+  "mech": "本地存储画布，撤销历史",
+  "license": "MIT",
+  "stars": 137556,
+  "latest_commit": "0d0121807d4ba7ec50b87f70f2cfcb9dc8817a91",
+  "latest_commit_shanghai": "2026-12-15 19:00"
+ },
+ {
+  "rank": 8,
+  "full": "marp-team/marp-cli",
+  "label": "源码或文档可见",
+  "s": [
+   27,
+   22,
+   10,
+   9
+  ],
+  "total": 68,
+  "use": "Markdown 转 PPTX / PDF",
+  "mech": "一条命令把 Markdown 转成 PPTX",
+  "license": "MIT",
+  "stars": 3971,
+  "latest_commit": "ffc4128626cbc64965fe1cc805717c6d4438c384",
+  "latest_commit_shanghai": "2026-09-08 22:23"
+ },
+ {
+  "rank": 9,
+  "full": "impress/impress.js",
+  "label": "源码或文档可见",
+  "s": [
+   22,
+   24,
+   12,
+   9
+  ],
+  "total": 67,
+  "use": "空间式演示",
+  "mech": "CSS 3D 变换 + hash 定位",
+  "license": "MIT",
+  "stars": 38146,
+  "latest_commit": "b44b9694b41fd2c076c3d1ad7a0c3e0cea9eb262",
+  "latest_commit_shanghai": "2026-07-23 15:05"
+ },
+ {
+  "rank": 10,
+  "full": "usablica/intro.js",
+  "label": "源码或文档可见",
+  "s": [
+   30,
+   24,
+   10,
+   3
+  ],
+  "total": 67,
+  "use": "引导讲解（备选）",
+  "mech": "步骤式高亮引导",
+  "license": "NOASSERTION",
+  "stars": 23464,
+  "latest_commit": "0c5bcfc7598f6cce7b36999f44c9533ef70385e3",
+  "latest_commit_shanghai": "2026-11-20 16:15"
+ },
+ {
+  "rank": 11,
+  "full": "shipshapecode/shepherd",
+  "label": "源码或文档可见",
+  "s": [
+   30,
+   22,
+   10,
+   3
+  ],
+  "total": 65,
+  "use": "引导讲解（备选）",
+  "mech": "步骤式引导，可挂在任意元素",
+  "license": "NOASSERTION",
+  "stars": 13847,
+  "latest_commit": "1abc97919a198b97a3b80fb3f2c00ebbe74ee14e",
+  "latest_commit_shanghai": "2026-12-11 23:50"
+ },
+ {
+  "rank": 12,
+  "full": "mermaid-js/mermaid",
+  "label": "源码或文档可见",
+  "s": [
+   22,
+   25,
+   6,
+   10
+  ],
+  "total": 63,
+  "use": "流程页的文字转流程图",
+  "mech": "文本描述生成流程图",
+  "license": "MIT",
+  "stars": 91543,
+  "latest_commit": "4379a86d28aac788b3b8ecee616c1f3ea69ea4ca",
+  "latest_commit_shanghai": "2026-12-17 06:11"
+ },
+ {
+  "rank": 13,
+  "full": "parallax/jsPDF",
+  "label": "源码或文档可见",
+  "s": [
+   22,
+   26,
+   6,
+   9
+  ],
+  "total": 63,
+  "use": "导出 PDF 讲义",
+  "mech": "浏览器端生成 PDF",
+  "license": "MIT",
+  "stars": 31318,
+  "latest_commit": "20d32998267745aa5336e299baa65d4f45916fb5",
+  "latest_commit_shanghai": "2026-09-13 13:23"
+ },
+ {
+  "rank": 14,
+  "full": "rive-app/rive-wasm",
+  "label": "源码或文档可见",
+  "s": [
+   24,
+   18,
+   12,
+   9
+  ],
+  "total": 63,
+  "use": "带状态机的动效",
+  "mech": "Rive 文件内置状态机，运行时切换",
+  "license": "MIT",
+  "stars": 1071,
+  "latest_commit": "2d0e56b66e922b66ead371a1b739edb469bac961",
+  "latest_commit_shanghai": "2026-12-17 08:12"
+ },
+ {
+  "rank": 15,
+  "full": "motiondivision/motion",
+  "label": "源码或文档可见",
+  "s": [
+   18,
+   24,
+   8,
+   10
+  ],
+  "total": 60,
+  "use": "原型里的过渡动效",
+  "mech": "声明式动画",
+  "license": "MIT",
+  "stars": 36771,
+  "latest_commit": "95c12c662dafdc03a923567d930a132b33e585f4",
+  "latest_commit_shanghai": "2026-12-15 19:20"
+ },
+ {
+  "rank": 16,
+  "full": "tldraw/tldraw",
+  "label": "源码或文档可见",
+  "s": [
+   20,
+   22,
+   14,
+   3
+  ],
+  "total": 59,
+  "use": "无限画布",
+  "mech": "画布 SDK",
+  "license": "NOASSERTION",
+  "stars": 51886,
+  "latest_commit": "4ef85f2787670b6eaaf5e4f94786dac1bac9bd93",
+  "latest_commit_shanghai": "2026-12-11 22:33"
+ },
+ {
+  "rank": 17,
+  "full": "storybookjs/storybook",
+  "label": "源码或文档可见",
+  "s": [
+   18,
+   18,
+   12,
+   10
+  ],
+  "total": 58,
+  "use": "组件状态展示",
+  "mech": "每个组件的每个状态单独成一页",
+  "license": "MIT",
+  "stars": 91971,
+  "latest_commit": "046e17541b07fc3cb021b9c24aae6c283d11e516",
+  "latest_commit_shanghai": "2026-12-16 23:48"
+ },
+ {
+  "rank": 18,
+  "full": "gnab/remark",
+  "label": "源码或文档可见",
+  "s": [
+   18,
+   24,
+   10,
+   3
+  ],
+  "total": 55,
+  "use": "浏览器内 Markdown 幻灯片",
+  "mech": "单 HTML 文件即可放映",
+  "license": "MIT",
+  "stars": 12993,
+  "latest_commit": "be58d65d59faca35f6ea3f55aeb8f65ef76305a3",
+  "latest_commit_shanghai": "2023-06-27 15:58"
+ },
+ {
+  "rank": 19,
+  "full": "davidjbradshaw/image-map-resizer",
+  "label": "源码或文档可见",
+  "s": [
+   16,
+   26,
+   4,
+   4
+  ],
+  "total": 50,
+  "use": "图片热区自适应",
+  "mech": "让 <map> 热区随图片缩放",
+  "license": "MIT",
+  "stars": 837,
+  "latest_commit": "d614c628922d289cdb3700c4ae25250badce6c1c",
+  "latest_commit_shanghai": "2023-09-16 17:35"
+ },
+ {
+  "rank": 20,
+  "full": "webslides/WebSlides",
+  "label": "源码或文档可见",
+  "s": [
+   18,
+   24,
+   6,
+   1
+  ],
+  "total": 49,
+  "use": "HTML 演示模板",
+  "mech": "现成版式",
+  "license": "MIT",
+  "stars": 6328,
+  "latest_commit": "9ec4fae96b9e2395745f8d6c89c595edd3886f79",
+  "latest_commit_shanghai": "2020-09-06 04:55"
+ }
+]

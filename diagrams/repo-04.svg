@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-label="hakimel/reveal.js 评分卡" font-family="PingFang SC,Noto Sans CJK SC,Microsoft YaHei,sans-serif">
+<rect width="600" height="330" fill="#c7a06f"/>
+<rect x="22" y="22" width="560" height="290" fill="#ddd5c4"/>
+<rect x="16" y="16" width="560" height="290" fill="#fbfaf6" stroke="#e4ded2"/>
+<text x="34" y="50" font-size="20" font-weight="700" fill="#23211d">hakimel/reveal.js</text>
+<text x="34" y="72" font-size="12" fill="#5d574d" font-family="Menlo,Consolas,monospace">#04 · MIT · 最新提交 2026-10-01 03:38（上海时间）· e240e17</text>
+<rect x="414" y="34" width="150" height="24" fill="none" stroke="#4f4a42"/><text x="489" y="51" font-size="13" text-anchor="middle" fill="#4f4a42" font-weight="700">源码或文档可见</text>
+<text x="34" y="114" font-size="13" fill="#23211d">业务适配</text>
+<rect x="150" y="102" width="300" height="14" fill="#f1ece1" stroke="#e4ded2"/><rect x="150" y="102" width="225.0" height="14" fill="#23211d"/>
+<line x1="450" y1="99" x2="450" y2="119" stroke="#c62f1f"/><text x="460" y="114" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">30/40</text>
+<text x="34" y="140" font-size="13" fill="#23211d">本地远程协同</text>
+<rect x="150" y="128" width="300" height="14" fill="#f1ece1" stroke="#e4ded2"/><rect x="150" y="128" width="250.0" height="14" fill="#23211d"/>
+<line x1="450" y1="125" x2="450" y2="145" stroke="#c62f1f"/><text x="460" y="140" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">25/30</text>
+<text x="34" y="166" font-size="13" fill="#23211d">运行追踪恢复</text>
+<rect x="150" y="154" width="300" height="14" fill="#f1ece1" stroke="#e4ded2"/><rect x="150" y="154" width="195.0" height="14" fill="#23211d"/>
+<line x1="450" y1="151" x2="450" y2="171" stroke="#c62f1f"/><text x="460" y="166" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">13/20</text>
+<text x="34" y="192" font-size="13" fill="#23211d">维护许可</text>
+<rect x="150" y="180" width="300" height="14" fill="#f1ece1" stroke="#e4ded2"/><rect x="150" y="180" width="300.0" height="14" fill="#23211d"/>
+<line x1="450" y1="177" x2="450" y2="197" stroke="#c62f1f"/><text x="460" y="192" font-size="12" fill="#c62f1f" font-family="Menlo,Consolas,monospace">10/10</text>
+<line x1="150" y1="208" x2="450" y2="208" stroke="#c62f1f" stroke-width=".8"/><line x1="150" y1="203" x2="150" y2="213" stroke="#c62f1f"/><line x1="450" y1="203" x2="450" y2="213" stroke="#c62f1f"/>
+<text x="300" y="224" font-size="12" text-anchor="middle" fill="#c62f1f" font-family="Menlo,Consolas,monospace">总分 78 / 100</text>
+<text x="34" y="248" font-size="13" font-weight="700" fill="#23211d">用在：网页版答辩稿的备选</text>
+<text x="34" y="270" font-size="13" fill="#5d574d">机制：URL hash 记住当前页，刷新后回到同一页；演讲者视图</text>
+</svg>

@@ -1,0 +1,255 @@
+{
+  "base": "本地静态服务器",
+  "ran_at_shanghai": "2026-12-17 11:16",
+  "pass": 47,
+  "total": 47,
+  "axe": {
+    "首页": 0,
+    "工具页": 0
+  },
+  "standalone_kb": 28,
+  "pptx_note": "python-pptx 读回 15 页（12 页正文 + 3 页备用）；LibreOffice 转 PDF：Pages:           15",
+  "standalone_note": "样例导出约 28 KB；用 file:// 打开，热区、状态切换、讲解都能用，外部请求 0、脚本错误 0",
+  "overflow390": {
+    "首页": 390,
+    "工具页": 390
+  },
+  "net_note": "首页和工具页对其他域名的请求 0 个",
+  "checks": [
+    {
+      "name": "首页标题",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "首页 AI 图片已加载（3 张，带 AI 生成标注）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "首页 20 张仓库卡 + 三分支图",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "最后一节是 #verify",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "SVG 图全部能加载",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "起始页 01 熄火停车",
+      "pass": true,
+      "detail": "01 熄火停车"
+    },
+    {
+      "name": "热区：锁车 → 02 检测 / 加载中",
+      "pass": true,
+      "detail": "状态 · 加载中"
+    },
+    {
+      "name": "02 页有 4 个状态按钮",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "after 6 秒自动进入超时",
+      "pass": true,
+      "detail": "状态 · 超时"
+    },
+    {
+      "name": "模拟检测到活动 → 03 遗留提醒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "同页状态热区：开窗通风",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "自定义状态显示中文名（无英文 id 外露）",
+      "pass": true,
+      "detail": "正常已开窗"
+    },
+    {
+      "name": "误报 → 04 人工复核",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "人工退回 → 回到 03",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "后退 → 04",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "回到起点",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "状态切换：出错",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "显示热区：带尺寸标注",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "讲解第 1 步出现讲解卡和引线",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "→ 第 2 步：02 加载中",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "讲解中暂停 after 计时（6 秒后仍是加载中）",
+      "pass": true,
+      "detail": "状态 · 加载中"
+    },
+    {
+      "name": "讲解中状态按钮禁用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "← 回到第 1 步",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "最后一步按钮文字提示结束",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "最后一步再点下一步 → 退出讲解",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Esc 退出讲解",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON 格式错误有提示",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "校验列出不存在的页面和讲解目标",
+      "pass": true,
+      "detail": "没有应用，发现 2 个问题：\n· park 的热区 lock 指向不存在的页面：nowhere\n· 讲解第 1 步的目标不存在：ghost"
+    },
+    {
+      "name": "合法修改被应用",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复样例",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件 HTML 用 file:// 打开：热区、状态、讲解都能用，0 个外部请求，0 个脚本错误",
+      "pass": true,
+      "detail": "02 后排检测 / 状态 · 超时 / 0 / "
+    },
+    {
+      "name": "导出原型 JSON 可解析且与样例一致",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "10 分钟毕设：每页秒数总和 = 600",
+      "pass": true,
+      "detail": "12,60,75,45,45,60,75,130,45,45,8"
+    },
+    {
+      "name": "每页至少 8 秒",
+      "pass": true,
+      "detail": "12,60,75,45,45,60,75,130,45,45,8"
+    },
+    {
+      "name": "5 分钟：总和 = 300，且删去低优先级页",
+      "pass": true,
+      "detail": "8页"
+    },
+    {
+      "name": "8 分钟大赛：总和 = 480，标题进入表头",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "15 分钟总和精确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "20 分钟总和精确",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PPTX：python-pptx 打开，页数 = 正文 + 3 页备用，封面是课题名，有备注",
+      "pass": true,
+      "detail": "15 | 车内遗留提醒（虚构） | 选题背景与问题｜从一个具体场景切入，再给问题的范围，别从行业"
+    },
+    {
+      "name": "PPTX：LibreOffice 能打开并转 PDF，页数一致",
+      "pass": true,
+      "detail": "Pages:           15"
+    },
+    {
+      "name": "Markdown 导出含表格和合计 600 秒",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON 导出可解析",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "390px 无横向溢出：首页",
+      "pass": true,
+      "detail": "390"
+    },
+    {
+      "name": "390px 无横向溢出：工具页",
+      "pass": true,
+      "detail": "390"
+    },
+    {
+      "name": "axe 违规 = 0（首页 + 工具页）",
+      "pass": true,
+      "detail": "{\"首页\":0,\"工具页\":0} "
+    },
+    {
+      "name": "外部域名请求 = 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "页面脚本错误 = 0",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}
