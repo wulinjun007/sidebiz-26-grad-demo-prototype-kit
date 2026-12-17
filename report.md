@@ -367,4 +367,4 @@
 - 单文件 HTML：样例导出约 28 KB；用 file:// 打开，热区、状态切换、讲解都能用，外部请求 0、脚本错误 0
 - PPTX：python-pptx 读回 15 页（12 页正文 + 3 页备用）；LibreOffice 转 PDF：Pages:           15
 - 网络：首页和工具页对其他域名的请求 0 个
-- HEAD：60/60 个文件返回 HTTP 200；有 content-length 的文件里，大小与本地不一致 1 个
+- HEAD：62/62 个文件返回 HTTP 200；content-length 与本地不一致 0 个
