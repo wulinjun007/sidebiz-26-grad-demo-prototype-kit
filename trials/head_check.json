@@ -1,373 +1,382 @@
 {
- "checked_at_shanghai": "2026-12-17 11:21",
+ "checked_at_shanghai": "2026-12-17 11:31",
  "base": "https://wulinjun007.github.io/sidebiz-26-grad-demo-prototype-kit/",
  "rate": "≤5 次/秒",
- "summary": "60/60 个文件返回 HTTP 200；content-length 与本地不一致 2 个（index.html、report.md）",
- "mismatch": [
-  "index.html",
-  "report.md"
- ],
+ "summary": "62/62 个文件返回 HTTP 200；content-length 与本地不一致 0 个",
+ "mismatch": [],
  "rows": [
   {
    "path": ".gitignore",
    "status": 200,
-   "content_length_header": "127",
+   "content_length_header": 127,
    "local_bytes": 127
   },
   {
    "path": ".nojekyll",
    "status": 200,
-   "content_length_header": "1",
-   "local_bytes": 1,
-   "body_bytes": 1
+   "content_length_header": 1,
+   "local_bytes": 1
   },
   {
    "path": "LICENSE",
    "status": 200,
-   "content_length_header": "1068",
+   "content_length_header": 1068,
    "local_bytes": 1068
   },
   {
    "path": "README.md",
    "status": 200,
-   "content_length_header": "1231",
+   "content_length_header": 1231,
    "local_bytes": 1231
   },
   {
    "path": "_build.py",
    "status": 200,
-   "content_length_header": "24265",
+   "content_length_header": 24265,
    "local_bytes": 24265
   },
   {
    "path": "_content.py",
    "status": 200,
-   "content_length_header": "7861",
+   "content_length_header": 7861,
    "local_bytes": 7861
   },
   {
    "path": "_sections.py",
    "status": 200,
-   "content_length_header": "19210",
+   "content_length_header": 19210,
    "local_bytes": 19210
   },
   {
    "path": "app.css",
    "status": 200,
-   "content_length_header": "1995",
+   "content_length_header": 1995,
    "local_bytes": 1995
   },
   {
    "path": "app.html",
    "status": 200,
-   "content_length_header": "6648",
+   "content_length_header": 6648,
    "local_bytes": 6648
   },
   {
    "path": "app.js",
    "status": 200,
-   "content_length_header": "10936",
+   "content_length_header": 10936,
    "local_bytes": 10936
   },
   {
    "path": "assets/img-data.js",
    "status": 200,
-   "content_length_header": "205512",
+   "content_length_header": 205512,
    "local_bytes": 205512
   },
   {
    "path": "assets/player-src.js",
    "status": 200,
-   "content_length_header": "21745",
+   "content_length_header": 21745,
    "local_bytes": 21745
   },
   {
    "path": "data/sample-proto.js",
    "status": 200,
-   "content_length_header": "8639",
+   "content_length_header": 8639,
    "local_bytes": 8639
   },
   {
    "path": "data/sample-proto.json",
    "status": 200,
-   "content_length_header": "10898",
+   "content_length_header": 10898,
    "local_bytes": 10898
   },
   {
    "path": "diagrams/branches.svg",
    "status": 200,
-   "content_length_header": "4670",
+   "content_length_header": 4670,
    "local_bytes": 4670
   },
   {
    "path": "diagrams/repo-01.svg",
    "status": 200,
-   "content_length_header": "2987",
+   "content_length_header": 2987,
    "local_bytes": 2987
   },
   {
    "path": "diagrams/repo-02.svg",
    "status": 200,
-   "content_length_header": "2949",
+   "content_length_header": 2949,
    "local_bytes": 2949
   },
   {
    "path": "diagrams/repo-03.svg",
    "status": 200,
-   "content_length_header": "2952",
+   "content_length_header": 2952,
    "local_bytes": 2952
   },
   {
    "path": "diagrams/repo-04.svg",
    "status": 200,
-   "content_length_header": "2971",
+   "content_length_header": 2971,
    "local_bytes": 2971
   },
   {
    "path": "diagrams/repo-05.svg",
    "status": 200,
-   "content_length_header": "2936",
+   "content_length_header": 2936,
    "local_bytes": 2936
   },
   {
    "path": "diagrams/repo-06.svg",
    "status": 200,
-   "content_length_header": "2939",
+   "content_length_header": 2939,
    "local_bytes": 2939
   },
   {
    "path": "diagrams/repo-07.svg",
    "status": 200,
-   "content_length_header": "2943",
+   "content_length_header": 2943,
    "local_bytes": 2943
   },
   {
    "path": "diagrams/repo-08.svg",
    "status": 200,
-   "content_length_header": "2935",
+   "content_length_header": 2935,
    "local_bytes": 2935
   },
   {
    "path": "diagrams/repo-09.svg",
    "status": 200,
-   "content_length_header": "2918",
+   "content_length_header": 2918,
    "local_bytes": 2918
   },
   {
    "path": "diagrams/repo-10.svg",
    "status": 200,
-   "content_length_header": "2926",
+   "content_length_header": 2926,
    "local_bytes": 2926
   },
   {
    "path": "diagrams/repo-11.svg",
    "status": 200,
-   "content_length_header": "2954",
+   "content_length_header": 2954,
    "local_bytes": 2954
   },
   {
    "path": "diagrams/repo-12.svg",
    "status": 200,
-   "content_length_header": "2932",
+   "content_length_header": 2932,
    "local_bytes": 2932
   },
   {
    "path": "diagrams/repo-13.svg",
    "status": 200,
-   "content_length_header": "2905",
+   "content_length_header": 2905,
    "local_bytes": 2905
   },
   {
    "path": "diagrams/repo-14.svg",
    "status": 200,
-   "content_length_header": "2941",
+   "content_length_header": 2941,
    "local_bytes": 2941
   },
   {
    "path": "diagrams/repo-15.svg",
    "status": 200,
-   "content_length_header": "2921",
+   "content_length_header": 2921,
    "local_bytes": 2921
   },
   {
    "path": "diagrams/repo-16.svg",
    "status": 200,
-   "content_length_header": "2895",
+   "content_length_header": 2895,
    "local_bytes": 2895
   },
   {
    "path": "diagrams/repo-17.svg",
    "status": 200,
-   "content_length_header": "2943",
+   "content_length_header": 2943,
    "local_bytes": 2943
   },
   {
    "path": "diagrams/repo-18.svg",
    "status": 200,
-   "content_length_header": "2919",
+   "content_length_header": 2919,
    "local_bytes": 2919
   },
   {
    "path": "diagrams/repo-19.svg",
    "status": 200,
-   "content_length_header": "2960",
+   "content_length_header": 2960,
    "local_bytes": 2960
   },
   {
    "path": "diagrams/repo-20.svg",
    "status": 200,
-   "content_length_header": "2904",
+   "content_length_header": 2904,
    "local_bytes": 2904
   },
   {
    "path": "index.html",
    "status": 200,
-   "content_length_header": "56388",
+   "content_length_header": 56589,
    "local_bytes": 56589
   },
   {
    "path": "iterations/ROUND_LOG.md",
    "status": 200,
-   "content_length_header": "3965",
+   "content_length_header": 3965,
    "local_bytes": 3965
   },
   {
    "path": "iterations/rounds.json",
    "status": 200,
-   "content_length_header": "3963",
+   "content_length_header": 3963,
    "local_bytes": 3963
   },
   {
    "path": "lib/player.css",
    "status": 200,
-   "content_length_header": "3120",
+   "content_length_header": 3120,
    "local_bytes": 3120
   },
   {
    "path": "lib/player.js",
    "status": 200,
-   "content_length_header": "3678",
+   "content_length_header": 3678,
    "local_bytes": 3678
   },
   {
    "path": "lib/proto-core.js",
    "status": 200,
-   "content_length_header": "13988",
+   "content_length_header": 13988,
    "local_bytes": 13988
   },
   {
    "path": "report.md",
    "status": 200,
-   "content_length_header": "33526",
+   "content_length_header": 33702,
    "local_bytes": 33702
   },
   {
    "path": "samples/ranked-repos.json",
    "status": 200,
-   "content_length_header": "7581",
+   "content_length_header": 7581,
    "local_bytes": 7581
   },
   {
    "path": "samples/raw-info.json",
    "status": 200,
-   "content_length_header": "10428",
+   "content_length_header": 10428,
    "local_bytes": 10428
   },
   {
    "path": "samples/readme-excerpts.json",
    "status": 200,
-   "content_length_header": "25383",
+   "content_length_header": 25383,
    "local_bytes": 25383
   },
   {
    "path": "styles.css",
    "status": 200,
-   "content_length_header": "5578",
+   "content_length_header": 5578,
    "local_bytes": 5578
   },
   {
    "path": "trials/first_run_findings.json",
    "status": 200,
-   "content_length_header": "1193",
+   "content_length_header": 1193,
    "local_bytes": 1193
+  },
+  {
+   "path": "trials/head_check.json",
+   "status": 200,
+   "content_length_header": 7502,
+   "local_bytes": 7502
   },
   {
    "path": "trials/package-lock.json",
    "status": 200,
-   "content_length_header": "8391",
+   "content_length_header": 8391,
    "local_bytes": 8391
   },
   {
    "path": "trials/package.json",
    "status": 200,
-   "content_length_header": "431",
+   "content_length_header": 431,
    "local_bytes": 431
   },
   {
    "path": "trials/shot.mjs",
    "status": 200,
-   "content_length_header": "1006",
+   "content_length_header": 1006,
    "local_bytes": 1006
   },
   {
    "path": "trials/t1_result.json",
    "status": 200,
-   "content_length_header": "977",
+   "content_length_header": 977,
    "local_bytes": 977
   },
   {
    "path": "trials/t1_xstate.mjs",
    "status": 200,
-   "content_length_header": "2194",
+   "content_length_header": 2194,
    "local_bytes": 2194
   },
   {
    "path": "trials/t2_driver.mjs",
    "status": 200,
-   "content_length_header": "2470",
+   "content_length_header": 2470,
    "local_bytes": 2470
   },
   {
    "path": "trials/t2_result.json",
    "status": 200,
-   "content_length_header": "644",
+   "content_length_header": 644,
    "local_bytes": 644
   },
   {
    "path": "trials/t3_pptx.mjs",
    "status": 200,
-   "content_length_header": "2315",
+   "content_length_header": 2315,
    "local_bytes": 2315
   },
   {
    "path": "trials/t3_result.json",
    "status": 200,
-   "content_length_header": "641",
+   "content_length_header": 641,
    "local_bytes": 641
   },
   {
    "path": "trials/t5_app.mjs",
    "status": 200,
-   "content_length_header": "14490",
+   "content_length_header": 14490,
    "local_bytes": 14490
+  },
+  {
+   "path": "trials/t5_live_result.json",
+   "status": 200,
+   "content_length_header": 6052,
+   "local_bytes": 6052
   },
   {
    "path": "trials/t5_result.json",
    "status": 200,
-   "content_length_header": "6008",
+   "content_length_header": 6008,
    "local_bytes": 6008
   },
   {
    "path": "vendor/LICENSE-pptxgenjs.txt",
    "status": 200,
-   "content_length_header": "1081",
+   "content_length_header": 1081,
    "local_bytes": 1081
   },
   {
    "path": "vendor/pptxgen.bundle.js",
    "status": 200,
-   "content_length_header": "460889",
+   "content_length_header": 460889,
    "local_bytes": 460889
   }
- ]
+ ],
+ "note": "本次核验针对 11:30 推送后的线上版本（main 602367b、gh-pages 0936574）。核验之后本文件自身和页面文字更新了一次，下次推送只改这几个记录文件。"
 }
