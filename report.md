@@ -360,10 +360,11 @@
 | t2 driver.js 讲解（Chromium） | 6/6 | trials/t2_result.json |
 | t3 PptxGenJS 导出 + 打开 | 5/5 | trials/t3_result.json |
 | t5 工具页自动测试（本地） | 47/47 | trials/t5_result.json |
+| t5 工具页自动测试（线上 GitHub Pages） | 47/47 | trials/t5_live_result.json |
 
 - axe：首页：0 个违规；工具页：0 个违规
 - 390px：首页：页面宽 390px；工具页：页面宽 390px
 - 单文件 HTML：样例导出约 28 KB；用 file:// 打开，热区、状态切换、讲解都能用，外部请求 0、脚本错误 0
 - PPTX：python-pptx 读回 15 页（12 页正文 + 3 页备用）；LibreOffice 转 PDF：Pages:           15
 - 网络：首页和工具页对其他域名的请求 0 个
-- HEAD：部署后补
+- HEAD：60/60 个文件返回 HTTP 200；有 content-length 的文件里，大小与本地不一致 1 个
